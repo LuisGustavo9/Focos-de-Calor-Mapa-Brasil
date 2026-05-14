@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Mapa de Focos de Calor - INPE</title>
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet-draw/dist/leaflet.draw.css"
+    />
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    />
+</head>
+<body>
+
+    <h1>Mapa de Focos de Calor</h1>
+
+    <p>Desenhe uma área no mapa para contar quantos focos de calor estão dentro dela.</p>
+
+    <div id="mapa"></div>
+
+    <div id="resultado">
+        Resultado: nenhum polígono selecionado.
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script src="https://unpkg.com/leaflet-draw/dist/leaflet.draw.js"></script>
+
+    <script src="{{ url_for('static', filename='js/mapa.js') }}"></script>
+
+</body>
+</html>
